@@ -1,0 +1,11 @@
+# Default-deny. Never commit private inputs or generated profiles.
+/*
+!/.gitignore
+!/README.md
+!/APD_Method.md
+!/Professional_Profile_Spec.md
+!/Example_Profile.md
+!/Profile_Report_Template.html
+!/Example_Profile.html
+!/LICENSE
+!/Example_Profile_Preview.png
