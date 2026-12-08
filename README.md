@@ -22,12 +22,26 @@ The result is a structured, reusable **personal professional profile**, not anot
 
 ## See the output
 
-![Screenshot of the fictional food-production professional profile report, showing its overview, knowledge counts and experience timeline](Example_Profile_Preview.png)
+**Fictional example · Equipment & Maintenance Engineering**
 
-*Actual screenshot of the fictional example report. The counts describe knowledge records, not skill ratings.*
+A short résumé is transformed into a structured understanding of work methods, decision boundaries, capabilities and possible business value. The example is adapted from a prior synthetic exercise; it is not a new V1.0 validation run.
 
-- [Markdown example](Example_Profile.md): the structured knowledge behind the report.
-- [HTML example](Example_Profile.html): download and open locally in a browser to explore diagrams, cases and professional analysis.
+### 1. From résumé to professional knowledge
+
+![Before and after: résumé fragments become structured work methods](Example_Profile_Preview.png)
+
+### 2. How capabilities connect
+
+![Evidence-aware capability map and integration hypothesis](Example_Knowledge_Map.png)
+
+### 3. Work practice, responsibility and professional context
+
+![Maintenance planning workflow, responsibility boundaries and professional context](Example_Report_Detail.png)
+
+*Rendered excerpts of the fictional report. Counts describe knowledge records, not ratings. Potential business value is not a verified performance result.*
+
+- [Markdown example](Example_Profile.md): the structured knowledge and source summaries behind the report.
+- [HTML example](Example_Profile.html): download and open locally for all eight perspectives, diagrams and professional theory references.
 
 Your own profile covers eight reading perspectives, adapted to your evidence and exploration goals:
 
@@ -99,7 +113,9 @@ APD 從 104 履歷、零散的工作或學習經歷、附件、自由敘述開�
 | [Profile_Report_Template.html](Profile_Report_Template.html) | Generic standalone report template |
 | [Example_Profile.md](Example_Profile.md) | Fictional knowledge example |
 | [Example_Profile.html](Example_Profile.html) | Fictional visual report |
-| [Example_Profile_Preview.png](Example_Profile_Preview.png) | Screenshot of the example report |
+| [Example_Profile_Preview.png](Example_Profile_Preview.png) | Before/after excerpt |
+| [Example_Knowledge_Map.png](Example_Knowledge_Map.png) | Capability relationships excerpt |
+| [Example_Report_Detail.png](Example_Report_Detail.png) | Workflow and theory excerpt |
 | [LICENSE](LICENSE) | MIT License |
 
 The repository's default-deny `.gitignore` reduces accidental publication of local materials but does not protect already tracked files or prevent forced additions. Always check staged files and history.
