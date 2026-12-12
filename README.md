@@ -10,7 +10,7 @@ Turn your experience into professional knowledge.
 
 **Human-led · Engineering-driven · Evidence-based**
 
-AI 輔助專業發展框架 · V1.1 RC1 · Core V1.0 · MIT License (existing APD materials; see License section)
+AI 輔助專業發展框架 · V1.1 · Core V1.0 · MIT License
 
 [Quick start](#quick-start) · [Example profile](Example_Profile.md) · [繁體中文](#繁體中文) · [License](LICENSE)
 
@@ -160,7 +160,7 @@ The repository's default-deny `.gitignore` reduces accidental publication of loc
 
 V1.0 is the first public release of a document-based method, not an application with a runtime or a validated career assessment. V0.8 was exercised in a synthetic end-to-end case and a manual-upload, read-only continuation; V0.9 RC2 was exercised from fragmented input through two interview rounds, a final supplement and an eight-perspective draft. V1.0 incorporates the reviewed HTML prototype and theory-enrichment rules; an integrated V1.0 end-to-end trial has not been performed. Long-term storage, correction propagation, cross-environment writes, interactive control stability and technical isolation have not been independently validated. Results depend on the assistant's capabilities and the information provided.
 
-V1.1 RC1 adds the optional Portfolio extension without changing Core V1.0. The fictional portfolio was accepted as a showcase in one collaborative design trial. See [example notes](portfolio/EXAMPLE_NOTES.md) for limitations; no new core validation or cross-profession validation is claimed.
+V1.1 adds the optional Portfolio extension without changing Core V1.0. The fictional portfolio was accepted as a showcase in one collaborative design trial. See [example notes](portfolio/EXAMPLE_NOTES.md) for limitations; no new core validation or cross-profession validation is claimed.
 
 Feedback on interview usability, knowledge structure and report clarity is welcome. Please use fictional or anonymized examples in public issues; never share private profiles.
 
@@ -170,4 +170,4 @@ Feedback on interview usability, knowledge structure and report clarity is welco
 
 ## License
 
-[MIT](LICENSE) — existing published APD materials retain their license. This release candidate proposes the same license for the newly authored public Portfolio documents and fictional example, subject to maintainer confirmation before release. It does not cover users' private inputs, generated personal profiles, private UI Library source materials or third-party assets.
+[MIT](LICENSE) — applies to the published APD materials, including the Portfolio documentation, fictional example, and included preview images. It does not cover users' private inputs, generated personal profiles, private UI Library source materials or third-party assets.

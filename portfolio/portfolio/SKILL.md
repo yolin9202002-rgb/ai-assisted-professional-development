@@ -5,7 +5,7 @@ description: Design, extend, critique or refine portfolios, professional work an
 
 # Portfolio｜專業成果與創意展示
 
-> V0.5 公開候選｜2026-12-11｜APD 延伸試行：互動式設計協作、內容驅動資訊架構與原位編輯；已完成單一 HTML 合成示範；使用者接受示範用途，跨用途與真實環境驗證仍有限。
+> V0.5 公開版｜2026-12-11｜APD 延伸試行：互動式設計協作、內容驅動資訊架構與原位編輯；已完成單一 HTML 合成示範；使用者接受示範用途，跨用途與真實環境驗證仍有限。
 
 ## 用途與選用
 

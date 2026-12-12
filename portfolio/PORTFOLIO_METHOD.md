@@ -1,6 +1,6 @@
-# APD Portfolio Application｜V0.3｜公開候選
+# APD Portfolio Application｜V0.3｜公開版
 
-2026-12-11｜公開發布候選；不改 APD V1.0 核心契約，不新增必做階段。
+2026-12-11｜公開版；不改 APD V1.0 核心契約，不新增必做階段。
 
 ## 目的與入口
 APD 專業檔案是權威，Portfolio 是按需衍生的展示成果；原 HTML 知識報告保留。讀取 [APD 方法](../APD_Method.md)、[成果規格](../Professional_Profile_Spec.md)、本文件、[Portfolio Skill V0.5](portfolio/SKILL.md) 及按需 [共用設計知識](COMMON_DESIGN_KNOWLEDGE.md)。以最新實際可讀的專業知識版本為準，不以例子、歷史對話、原報告的樣式或記憶取代事實。
