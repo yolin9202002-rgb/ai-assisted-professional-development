@@ -1,3 +1,5 @@
+![AI-assisted Professional Development — Knowledge Discovery, Capability Mapping, Professional Growth](APD_Social_Preview.png)
+
 # AI-assisted Professional Development (APD)
 
 **Knowledge Discovery · Capability Mapping · Professional Growth**
@@ -8,7 +10,7 @@ Turn your experience into professional knowledge.
 
 **Human-led · Engineering-driven · Evidence-based**
 
-AI 輔助專業發展框架 · V1.0 · MIT License
+AI 輔助專業發展框架 · V1.1 RC1 · Core V1.0 · MIT License (existing APD materials; see License section)
 
 [Quick start](#quick-start) · [Example profile](Example_Profile.md) · [繁體中文](#繁體中文) · [License](LICENSE)
 
@@ -43,6 +45,13 @@ A short résumé is transformed into a structured understanding of work methods,
 - [Markdown example](Example_Profile.md): the structured knowledge and source summaries behind the report.
 - [HTML example](Example_Profile.html): download and open locally for all eight perspectives, diagrams and professional theory references.
 
+
+### 4. Optional professional portfolio
+
+![Fictional editable portfolio — Driven by precision](Example_Portfolio_Preview.png)
+
+[Download the standalone portfolio](Example_Portfolio.html) (open locally in a browser). This is a fictional presentation derived from the same [Example Profile](Example_Profile.md), not a replacement for the knowledge report. Four sections, editable content, local saving, discard and self-contained HTML export demonstrate one possible design. The semiconductor equipment drawing is conceptual, not evidence of a real employer or machine. This is an optional downstream example, not a fixed design template, a new APD core version, or a new core validation run.
+
 Your own profile covers eight reading perspectives, adapted to your evidence and exploration goals:
 
 | Professional background | Knowledge and practice |
@@ -65,6 +74,14 @@ Use the APD method and profile specification to help me discover and systematica
 ```
 
 You can correct, skip, deepen or stop the conversation at any time. Review the resulting profile before approving its private version.
+
+## Optional Portfolio Skill (V0.5)
+
+After creating a professional profile, give the assistant the latest profile and the [Portfolio application method](portfolio/PORTFOLIO_METHOD.md), [Portfolio Skill](portfolio/portfolio/SKILL.md), and [common design knowledge](portfolio/COMMON_DESIGN_KNOWLEDGE.md). Choose AI-led design or collaborative design, and change the level of participation when needed. The assistant should design from the evidence and audience, not reuse the fictional example as a template. This document-based extension is optional and has no automatic installation, hosting, or publication behavior.
+
+```text
+Use my latest APD professional profile and the Portfolio method and skill. Design a private standalone portfolio based on my actual evidence. Let me choose important design decisions or delegate them to you. Do not invent facts, change the source profile, or publish without permission.
+```
 
 ## How it works
 
@@ -92,6 +109,18 @@ APD 從 104 履歷、零散的工作或學習經歷、附件、自由敘述開�
 
 最終成果為八構面的個人專業檔案：個人專業概述、職業與實踐經歷、專業知識與方法、專業能力、專案與代表性經驗、專業貢獻、專業價值及專業發展。Markdown 或累積式 ZIP 保存權威知識及接續紀錄；單檔 HTML 提供可離線閱讀的視覺化分析報告。理論與商業知識補充須與個人事實分開。依實際需求才衍生履歷、面試材料等成果。
 
+### 選用成果：專業作品集
+
+[下載單一離線 HTML 示範](Example_Portfolio.html)，以同一合成專業檔案衍生 About、Experience、Expertise、Case Studies；可編輯、存檔、捨棄及匯出完整 HTML。半導體設備為概念圖；此為一種設計成果，非所有使用者的固定模板，亦非 APD 核心新版驗證。請下載後以瀏覽器開啟。
+
+### Portfolio Skill（選用延伸）
+
+完成專業檔案後，將最新主檔與[作品集應用方法](portfolio/PORTFOLIO_METHOD.md)、[Portfolio Skill V0.5](portfolio/portfolio/SKILL.md)、[共用設計知識](portfolio/COMMON_DESIGN_KNOWLEDGE.md) 提供給 AI。可選擇 AI 自主設計、逐步協作或指定設計，依內容與受眾產生獨立設計，而非固定工業風模板。這是文件式方法，不需安裝程式，也不自動公開。
+
+```text
+請讀取我的最新版 APD 專業檔案及 Portfolio 方法與 Skill。依真實內容設計私人單一離線作品集，重要設計決策由我選擇或委派；不補造事實、不覆寫主檔、不自動公開。
+```
+
 ### 快速使用
 
 1. 提供 AI [方法文件](APD_Method.md)及[成果規格](Professional_Profile_Spec.md)，視需要提供[HTML 報告模板](Profile_Report_Template.html)。
@@ -116,13 +145,22 @@ APD 從 104 履歷、零散的工作或學習經歷、附件、自由敘述開�
 | [Example_Profile_Preview.png](Example_Profile_Preview.png) | Before/after excerpt |
 | [Example_Knowledge_Map.png](Example_Knowledge_Map.png) | Capability relationships excerpt |
 | [Example_Report_Detail.png](Example_Report_Detail.png) | Workflow and theory excerpt |
-| [LICENSE](LICENSE) | MIT License |
+| [Example_Portfolio.html](Example_Portfolio.html) | Optional fictional standalone editable portfolio |
+| [Example_Portfolio_Preview.png](Example_Portfolio_Preview.png) | Portfolio screenshot |
+| [Portfolio method](portfolio/PORTFOLIO_METHOD.md) | Optional downstream workflow |
+| [Portfolio Skill V0.5](portfolio/portfolio/SKILL.md) | Reusable design capabilities |
+| [Common design knowledge](portfolio/COMMON_DESIGN_KNOWLEDGE.md) | Public design guidance |
+| [Example notes](portfolio/EXAMPLE_NOTES.md) | Example decisions and validation scope |
+| [CHANGELOG](CHANGELOG.md) | Release history |
+| [LICENSE](LICENSE) | Existing MIT License |
 
 The repository's default-deny `.gitignore` reduces accidental publication of local materials but does not protect already tracked files or prevent forced additions. Always check staged files and history.
 
 ## Status / 驗證範圍
 
 V1.0 is the first public release of a document-based method, not an application with a runtime or a validated career assessment. V0.8 was exercised in a synthetic end-to-end case and a manual-upload, read-only continuation; V0.9 RC2 was exercised from fragmented input through two interview rounds, a final supplement and an eight-perspective draft. V1.0 incorporates the reviewed HTML prototype and theory-enrichment rules; an integrated V1.0 end-to-end trial has not been performed. Long-term storage, correction propagation, cross-environment writes, interactive control stability and technical isolation have not been independently validated. Results depend on the assistant's capabilities and the information provided.
+
+V1.1 RC1 adds the optional Portfolio extension without changing Core V1.0. The fictional portfolio was accepted as a showcase in one collaborative design trial. See [example notes](portfolio/EXAMPLE_NOTES.md) for limitations; no new core validation or cross-profession validation is claimed.
 
 Feedback on interview usability, knowledge structure and report clarity is welcome. Please use fictional or anonymized examples in public issues; never share private profiles.
 
@@ -132,4 +170,4 @@ Feedback on interview usability, knowledge structure and report clarity is welco
 
 ## License
 
-[MIT](LICENSE) — applies to the published APD materials only, not users' private inputs or generated personal profiles.
+[MIT](LICENSE) — existing published APD materials retain their license. This release candidate proposes the same license for the newly authored public Portfolio documents and fictional example, subject to maintainer confirmation before release. It does not cover users' private inputs, generated personal profiles, private UI Library source materials or third-party assets.
