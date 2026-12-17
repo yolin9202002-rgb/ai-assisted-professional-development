@@ -10,7 +10,7 @@ Turn your experience into professional knowledge.
 
 **Human-led · Engineering-driven · Evidence-based**
 
-AI 輔助專業發展框架 · V1.1 · Core V1.0 · MIT License
+AI 輔助專業發展框架 · V1.3 · Core V1.0 · MIT License
 
 [Quick start](#quick-start) · [Example profile](Example_Profile.md) · [繁體中文](#繁體中文) · [License](LICENSE)
 
@@ -75,12 +75,12 @@ Use the APD method and profile specification to help me discover and systematica
 
 You can correct, skip, deepen or stop the conversation at any time. Review the resulting profile before approving its private version.
 
-## Optional Portfolio Skill (V0.5)
+## Optional Portfolio Skill (V0.7)
 
-After creating a professional profile, give the assistant the latest profile and the [Portfolio application method](portfolio/PORTFOLIO_METHOD.md), [Portfolio Skill](portfolio/portfolio/SKILL.md), and [common design knowledge](portfolio/COMMON_DESIGN_KNOWLEDGE.md). Choose AI-led design or collaborative design, and change the level of participation when needed. The assistant should design from the evidence and audience, not reuse the fictional example as a template. This document-based extension is optional and has no automatic installation, hosting, or publication behavior.
+After creating a professional profile, give the assistant the latest profile and the [Portfolio application method](portfolio/PORTFOLIO_METHOD.md), [Portfolio Skill](portfolio/portfolio/SKILL.md), and [common design knowledge](portfolio/COMMON_DESIGN_KNOWLEDGE.md). Use [professional communication craft](portfolio/PROFESSIONAL_COMMUNICATION_CRAFT.md) and the [visual foundations and craft reference](portfolio/VISUAL_FOUNDATIONS_AND_DESIGN_CRAFT.md) when deeper knowledge is needed. The extension combines two complementary capabilities: organize and explain professional knowledge with depth and fidelity, then develop appropriate visual and interaction form, with feedback in both directions. The extension also supports professional case presentations and interview presentations when requested, adapted to the actual medium. Choose collaborative design or explicitly delegate design decisions; participation can change as the work develops. The assistant and user can research, compare, create and refine together. A local design choice is not approval to produce or publish the complete work. The assistant should design from the evidence and audience, not reuse the fictional example as a template. This document-based extension is optional and has no automatic installation, hosting, or publication behavior.
 
 ```text
-Use my latest APD professional profile and the Portfolio method and skill. Design a private standalone portfolio based on my actual evidence. Let me choose important design decisions or delegate them to you. Do not invent facts, change the source profile, or publish without permission.
+Use my latest APD professional profile and the Portfolio method and skill. Design a private standalone portfolio based on my actual evidence. First understand my purpose, audience and evidence; let me choose important design decisions or explicitly delegate them to you. Develop the content and visual expression together where useful. Do not invent facts, change the source profile, or publish without permission.
 ```
 
 ## How it works
@@ -115,10 +115,10 @@ APD 從 104 履歷、零散的工作或學習經歷、附件、自由敘述開�
 
 ### Portfolio Skill（選用延伸）
 
-完成專業檔案後，將最新主檔與[作品集應用方法](portfolio/PORTFOLIO_METHOD.md)、[Portfolio Skill V0.5](portfolio/portfolio/SKILL.md)、[共用設計知識](portfolio/COMMON_DESIGN_KNOWLEDGE.md) 提供給 AI。可選擇 AI 自主設計、逐步協作或指定設計，依內容與受眾產生獨立設計，而非固定工業風模板。這是文件式方法，不需安裝程式，也不自動公開。
+完成專業檔案後，將最新主檔與[作品集應用方法](portfolio/PORTFOLIO_METHOD.md)、[Portfolio Skill V0.7](portfolio/portfolio/SKILL.md)、[共用設計知識](portfolio/COMMON_DESIGN_KNOWLEDGE.md) 提供給 AI；有專業內容組織或解說需求時按需取用[專業傳達工藝](portfolio/PROFESSIONAL_COMMUNICATION_CRAFT.md)，有深入視覺工藝需求時取用[視覺基礎與設計工藝](portfolio/VISUAL_FOUNDATIONS_AND_DESIGN_CRAFT.md)。像專業講者一樣發展精準、有深度的內容，像專業設計師一樣創造適切形式，兩者相互啟發。亦可依需求適配面試簡報與專業案例展示。可共同研究、比較、創造與精修，或明確委派 AI 自主設計、指定設計，依內容與受眾產生獨立設計，而非固定工業風模板。這是文件式方法，不需安裝程式，也不自動公開。
 
 ```text
-請讀取我的最新版 APD 專業檔案及 Portfolio 方法與 Skill。依真實內容設計私人單一離線作品集，重要設計決策由我選擇或委派；不補造事實、不覆寫主檔、不自動公開。
+請讀取我的最新版 APD 專業檔案及 Portfolio 方法與 Skill。依真實內容設計私人單一離線作品集，先理解目的、受眾與證據，重要設計決策由我選擇或明確委派，按需共同發展內容與形式；不補造事實、不覆寫主檔、不自動公開。
 ```
 
 ### 快速使用
@@ -148,8 +148,10 @@ APD 從 104 履歷、零散的工作或學習經歷、附件、自由敘述開�
 | [Example_Portfolio.html](Example_Portfolio.html) | Optional fictional standalone editable portfolio |
 | [Example_Portfolio_Preview.png](Example_Portfolio_Preview.png) | Portfolio screenshot |
 | [Portfolio method](portfolio/PORTFOLIO_METHOD.md) | Optional downstream workflow |
-| [Portfolio Skill V0.5](portfolio/portfolio/SKILL.md) | Reusable design capabilities |
+| [Portfolio Skill V0.7](portfolio/portfolio/SKILL.md) | Reusable design capabilities |
 | [Common design knowledge](portfolio/COMMON_DESIGN_KNOWLEDGE.md) | Public design guidance |
+| [Professional communication craft](portfolio/PROFESSIONAL_COMMUNICATION_CRAFT.md) | Optional deeper content and explanation reference |
+| [Visual foundations and craft](portfolio/VISUAL_FOUNDATIONS_AND_DESIGN_CRAFT.md) | Optional deeper design reference |
 | [Example notes](portfolio/EXAMPLE_NOTES.md) | Example decisions and validation scope |
 | [CHANGELOG](CHANGELOG.md) | Release history |
 | [LICENSE](LICENSE) | Existing MIT License |
@@ -161,6 +163,14 @@ The repository's default-deny `.gitignore` reduces accidental publication of loc
 V1.0 is the first public release of a document-based method, not an application with a runtime or a validated career assessment. V0.8 was exercised in a synthetic end-to-end case and a manual-upload, read-only continuation; V0.9 RC2 was exercised from fragmented input through two interview rounds, a final supplement and an eight-perspective draft. V1.0 incorporates the reviewed HTML prototype and theory-enrichment rules; an integrated V1.0 end-to-end trial has not been performed. Long-term storage, correction propagation, cross-environment writes, interactive control stability and technical isolation have not been independently validated. Results depend on the assistant's capabilities and the information provided.
 
 V1.1 adds the optional Portfolio extension without changing Core V1.0. The fictional portfolio was accepted as a showcase in one collaborative design trial. See [example notes](portfolio/EXAMPLE_NOTES.md) for limitations; no new core validation or cross-profession validation is claimed.
+
+V1.2 deepens the optional design documentation (Method V0.4, Skill and Common V0.6, Visual Foundations & Design Craft V1.0). It preserves the original V1.0 fictional portfolio and Core V1.0. The new guidance does not impose a design style, install a runtime, or add a mandatory stage. This is a documentation update; independent cross-profession, natural collaboration and interview presentation validation of the new guidance remains open.
+
+V1.2 深化專業策展、形式語言、排印、證據保真、共同創造與媒介適配；保留既有示範與核心。新版方法的跨職業、自然協作及面試實際成效尚未驗證。
+
+V1.3 integrates the V1.2 documentation update and adds purpose-led co-creation, professional communication craft, and visual judgment and refinement (Method V0.5, Skill and Common V0.7, Communication Craft V1.0, Visual Foundations V1.1). It retains Core V1.0, the fictional examples and the original preview assets. It is a document-based extension, not a new application, fixed design process or independently validated improvement. No new core or end-to-end portfolio trial is claimed.
+
+V1.3 統整 V1.2 及後續共同創造、專業傳達與設計工藝研究；以使用者主導、真實專業知識及證據為基礎。示範與 Core 不變；真實使用與跨職業效果仍待驗證。
 
 Feedback on interview usability, knowledge structure and report clarity is welcome. Please use fictional or anonymized examples in public issues; never share private profiles.
 
